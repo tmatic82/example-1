@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm ls *)",
+      "WebFetch(domain:developers.cloudflare.com)",
+      "Bash(npx wrangler *)",
+      "Bash(npm run *)",
+      "Bash([ -f \"$MEM\" ])"
+    ]
+  }
+}
